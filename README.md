@@ -24,7 +24,7 @@ From time to time, the Gemfile for this project will be updated, so it's a good 
 dependencies with:
 
 ```
-$ bundle update          # Update all dependencies
+$ bundle update --all    # Update all dependencies
 ```
 
 To update or install a specific dependency, use update with the package name as an argument:
